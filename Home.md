@@ -1,0 +1,9 @@
+## Welcome to the DataDisplay wiki!
+
+DataDisplay (JDataDisplay) is a library of Java Swing JPanels that contains helpful visual aids to represent data (i.e. Cartesian plot, charts). The Library is alpha stage and a major WIP. This wiki is also a current WIP so check the Test files in the source to help get an idea for code usage.
+
+Guide:
+* The Frame
+* Cartesian Graph
+
+
