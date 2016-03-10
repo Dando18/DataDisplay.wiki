@@ -13,3 +13,8 @@ You can plot points using `Point(x,y)` or `(x,y)`
     cg.plot(new Point(x,y));
     cg.plot(x,y);
 
+**Panel Properties**
+
+The panel has several editable properties:
+* `setPointColor(Color)` & `getPointColor()`
+* `setConnectPoints(boolean)` & `getConnectPoints()`
