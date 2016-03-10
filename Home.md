@@ -7,3 +7,7 @@ Guide:
 * [[Adding a Cartesian Graph|Cartesian Graph]]
 
 
+Here's a sample output (alpha image):
+![](https://github.com/Dando18/DataDisplay/blob/master/images/Cartesian_Graph_Example.png)
+
+
