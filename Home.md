@@ -4,6 +4,6 @@ DataDisplay (JDataDisplay) is a library of Java Swing JPanels that contains help
 
 Guide:
 * [[Start: Creating the Frame|The Frame]]
-* [[Cartesian Graph|Cartesian Graph]]
+* [[Adding a Cartesian Graph|Cartesian Graph]]
 
 
