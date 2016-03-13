@@ -5,6 +5,7 @@ DataDisplay (JDataDisplay) is a library of Java Swing JPanels that contains help
 Guide:
 * [[Start: Creating the Frame|The Frame]]
 * [[Adding a Cartesian Graph|Cartesian Graph]]
+* [[Adding a Bar Chart|BarChart]]
 
 
 Here's a sample output using the count of prime factors (alpha image):
