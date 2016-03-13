@@ -6,6 +6,7 @@ Guide:
 * [[Start: Creating the Frame|The Frame]]
 * [[Adding a Cartesian Graph|Cartesian Graph]]
 * [[Adding a Bar Chart|Bar Chart]]
+* [[Adding a Pie Chart|Pie Chart]]
 
 
 Here's a sample output using the count of prime factors (alpha image):
