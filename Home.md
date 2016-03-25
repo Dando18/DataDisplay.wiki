@@ -7,6 +7,7 @@ Guide:
 * [[Adding a Cartesian Graph|Cartesian Graph]]
 * [[Adding a Bar Chart|Bar Chart]]
 * [[Adding a Pie Chart|Pie Chart]]
+* [[Adding a Polar Graph|Polar Graph]]
 
 
 Here's a sample output using the count of prime factors (alpha image):
