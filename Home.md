@@ -8,6 +8,7 @@ Guide:
 * [[Adding a Bar Chart|Bar Chart]]
 * [[Adding a Pie Chart|Pie Chart]]
 * [[Adding a Polar Graph|Polar Graph]]
+* [[Adding an Image View|Image View]]
 
 
 Here's a sample output using the count of prime factors (alpha image):
