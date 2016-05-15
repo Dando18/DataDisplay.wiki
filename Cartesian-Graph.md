@@ -19,7 +19,7 @@ Interpolate points using a [Lagrange Polynomial](https://en.wikipedia.org/wiki/L
 
     cg.setConnectPoints(true); // must call to show interpolation
     cg.interpolatePoints();
-    cg.showEquation();         // shows Lagrange polynomial
+    cg.showEquation();         // displays Lagrange polynomial equation in top left
 
 **Panel Properties**
 
