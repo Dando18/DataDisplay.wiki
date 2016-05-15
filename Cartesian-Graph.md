@@ -1,5 +1,5 @@
 ### Cartesian Graph
-The Cartesian Graph class is an extension of JPanel. It is a functional, resizable Cartesian Coordinate system. Properties of the class are still a **WIP**. 
+The [Cartesian Graph class](https://github.com/Dando18/DataDisplay/blob/master/src/com/datadisplay/CartesianGraph.java) is an extension of JPanel. It is a functional, resizable Cartesian Coordinate system. Properties of the class are still a **WIP**. 
 
 To create a Cartesian Graph Panel:
 
