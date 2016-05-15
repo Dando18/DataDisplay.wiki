@@ -6,7 +6,7 @@ To create an Image View:
     DataDisplay dd = new DataDisplay();
     ImageView iv = new ImageView();
 
-***Displaying an Image***
+**Displaying an Image**
 Simply pass in an `Image` object to display it in the panel.
 
     iv.showImage(ImageIO.read(new File("<image path>"))); // NOTE: 'ImageIO.read(File)' throws IOException
