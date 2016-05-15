@@ -13,6 +13,14 @@ You can plot points using `Point(x,y)` or `(x,y)`
     cg.plot(new Point(x,y));
     cg.plot(x,y);
 
+**Interpolating Points**
+
+Interpolate points using a [Lagrange Polynomial](https://en.wikipedia.org/wiki/Lagrange_polynomial) 
+
+    cg.setConnectPoints(true); // must call to show interpolation
+    cg.interpolatePoints();
+    cg.showEquation();         // shows Lagrange polynomial
+
 **Panel Properties**
 
 The panel has several editable properties:
