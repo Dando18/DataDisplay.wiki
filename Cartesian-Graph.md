@@ -32,6 +32,7 @@ The panel has several editable properties:
 * `setPointColor(Color)` & `getPointColor()`
 * `setConnectPoints(boolean)` & `getConnectPoints()`
 * `setPrecision(int)` & `getPrecision()`
+
 Show Data Calculations:
 * `showMean()` & `hideMean()`
 * `showStandardDeviation()` & `hideStandardDeviation()`
