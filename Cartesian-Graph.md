@@ -31,3 +31,10 @@ or you can use [Linear Interpolation](https://en.wikipedia.org/wiki/Linear_inter
 The panel has several editable properties:
 * `setPointColor(Color)` & `getPointColor()`
 * `setConnectPoints(boolean)` & `getConnectPoints()`
+* `setPrecision(int)` & `getPrecision()`
+Show Data Calculations:
+* `showMean()` & `hideMean()`
+* `showStandardDeviation()` & `hideStandardDeviation()`
+* `showLeastSquaresLine()` & `hideLeastSquaresLine()`
+* `showLabels()`& `hideLabels()`
+* `showGrid()` & `hideGrid()`
