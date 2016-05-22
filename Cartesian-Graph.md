@@ -30,6 +30,7 @@ or you can use [Linear Interpolation](https://en.wikipedia.org/wiki/Linear_inter
 
 The panel has several editable properties:
 * `setPointColor(Color)` & `getPointColor()`
+* `setLineColor(Color)` & `getLineColor()`
 * `setConnectPoints(boolean)` & `getConnectPoints()`
 * `setPrecision(int)` & `getPrecision()`
 
