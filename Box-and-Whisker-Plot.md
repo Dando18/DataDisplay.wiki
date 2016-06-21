@@ -2,3 +2,18 @@
 Conventional [box and whisker plot](https://en.wikipedia.org/wiki/Box_plot) (also called box plot). Extends JPanel.
 
 **Initializing the Box Plot**
+
+    DataDisplay dd = new DataDisplay();
+    BoxAndWhiskerPlot bawp = dd.showBoxAndWhiskerPlot();
+
+
+**Adding Plots**
+
+```ArrayList<Double> al = new ArrayList<Double>();
+al.add(5);
+.
+.
+.
+al.add(85);
+bawp.addPlot(al);
+```
