@@ -3,9 +3,10 @@ Conventional [box and whisker plot](https://en.wikipedia.org/wiki/Box_plot) (als
 
 **Initializing the Box Plot**
 
-    DataDisplay dd = new DataDisplay();
-    BoxAndWhiskerPlot bawp = dd.showBoxAndWhiskerPlot();
-
+```java
+DataDisplay dd = new DataDisplay();
+BoxAndWhiskerPlot bawp = dd.showBoxAndWhiskerPlot();
+```
 
 **Adding Plots**
 
