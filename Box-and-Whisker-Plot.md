@@ -9,7 +9,8 @@ Conventional [box and whisker plot](https://en.wikipedia.org/wiki/Box_plot) (als
 
 **Adding Plots**
 
-```ArrayList<Double> al = new ArrayList<Double>();
+```java
+ArrayList<Double> al = new ArrayList<Double>();
 al.add(5);
 .
 .
