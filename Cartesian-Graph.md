@@ -3,28 +3,36 @@ The [Cartesian Graph class](https://github.com/Dando18/DataDisplay/blob/master/s
 
 To create a Cartesian Graph Panel:
 
-    DataDisplay dd = new DataDisplay();
-    CartesianGraph cg = dd.showCartesian();
+```java
+DataDisplay dd = new DataDisplay();
+CartesianGraph cg = dd.showCartesian();
+```
 
 **Plotting Points**
 
 You can plot points using `Point(x,y)` or `(x,y)`
 
-    cg.plot(new Point(x,y));
-    cg.plot(x,y);
+```java
+cg.plot(new Point(x,y));
+cg.plot(x,y);
+```
 
 **Interpolating Points**
 
 Interpolate points using a [Lagrange Polynomial](https://en.wikipedia.org/wiki/Lagrange_polynomial) 
 
-    cg.setConnectPoints(true); // must call to show interpolation
-    cg.interpolatePoints();
-    cg.showEquation();         // displays Lagrange polynomial equation in top left (optional)
+```java
+cg.setConnectPoints(true); // must call to show interpolation
+cg.interpolatePoints();
+cg.showEquation();         // displays Lagrange polynomial equation in top left (optional)
+```
 
 or you can use [Linear Interpolation](https://en.wikipedia.org/wiki/Linear_interpolation)
 
-    cg.setConnectPoints(true); // must call to show interpolation
-    cg.linearInterpolation();
+```java
+cg.setConnectPoints(true); // must call to show interpolation
+cg.linearInterpolation();
+```
 
 **Panel Properties**
 
