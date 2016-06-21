@@ -3,14 +3,18 @@ The bar chart is a conventional bar chart that extends JPanel and is fully resiz
 
 **Initializing the Chart**
 
-    BarChart bc = dataDisplay.showBarChart();
+```java
+BarChart bc = dataDisplay.showBarChart();
+```
 
 **Adding Values**
 
 To add values, simply invoke the `addValue(int)` method.
 
-    bc.addValue(3);
-    bc.addValue(8);
+```java
+bc.addValue(3);
+bc.addValue(8);
+```
 
 **Bar Chart Properties**
 
