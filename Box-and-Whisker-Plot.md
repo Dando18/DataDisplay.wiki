@@ -17,4 +17,5 @@ al.add(5);
 .
 al.add(85);
 bawp.addPlot(al);
+bawp.addValues(1.0,2.0,7.0,9.0,35.0);        // NOTE: Creates a new Box Plot
 ```
