@@ -3,6 +3,7 @@ An R-styled console that incorporates the DataDisplay graphical windows and basi
 
 
 **Variable Assignment**
+
 Variables names must contain only lower case letters and numbers. They also may not start with a number.
 i.e.:
 ```java
@@ -28,6 +29,7 @@ i.e.:
 ```
 
 **Plotting**
+
 NOTE: below 'title="..." -f -m' are all optional arguments
       * `-f` - fullscreen
       * `-m` - opens minimized
