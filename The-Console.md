@@ -33,7 +33,7 @@ i.e.:
 NOTE: below 'title="..." -f -m' are all optional arguments
 * `-f` - fullscreen
 * `-m` - opens minimized
-* `title="..." - sets title of bar chart
+* `title="..."` - sets title of bar chart
 ```java
 >>> barchart [2,3,5,7,9,11,13,17,19] title="Primes to 19" -f -m
 ```
