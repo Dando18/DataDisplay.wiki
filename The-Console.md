@@ -30,7 +30,7 @@ i.e.:
 
 **Plotting**
 
-NOTE: below 'title="..." -f -m' are all optional arguments
+NOTE: below `title="..." -f -m` are all optional arguments
 * `-f` - fullscreen
 * `-m` - opens minimized
 * `title="..."` - sets title of bar chart
