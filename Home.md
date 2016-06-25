@@ -10,6 +10,7 @@ Guide:
 * [[Adding a Polar Graph|Polar Graph]]
 * [[Adding an Image View|Image View]]
 * [[Adding a Box and Whisker Plot|Box and Whisker Plot]]
+
 Console:
 * [[Console Basics|The Console]]
 
