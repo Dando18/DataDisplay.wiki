@@ -10,6 +10,8 @@ Guide:
 * [[Adding a Polar Graph|Polar Graph]]
 * [[Adding an Image View|Image View]]
 * [[Adding a Box and Whisker Plot|Box and Whisker Plot]]
+Console:
+* [[Console Basics|The Console]]
 
 
 Here's a sample output using the count of prime factors (v.0.0.1 image):
